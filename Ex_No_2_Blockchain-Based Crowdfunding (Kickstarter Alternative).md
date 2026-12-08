@@ -61,19 +61,19 @@ contract Crowdfunding {
 }
 ```
 # Expected Output:
+
 Users can contribute ETH to the campaign.
 
-<img width="1600" height="850" alt="WhatsApp Image 2026-12-03 at 12 38 52" src="https://github.com/user-attachments/assets/f6ba4e06-d441-4366-859f-bed796b78b17" />
+<img width="1530" height="690" alt="CROWD FUNDING (1)" src="https://github.com/user-attachments/assets/e6db660d-42f3-45dc-808d-24f4cd069233" />
 
 If the goal is met, the creator can withdraw funds:
 
-<img width="1600" height="850" alt="WhatsApp Image 2026-12-03 at 12 31 48" src="https://github.com/user-attachments/assets/07130d98-d6d2-4083-a12e-43314ffc4261" />
+<img width="1526" height="685" alt="CROWD FUNDING (2)" src="https://github.com/user-attachments/assets/4e83473f-f859-473c-afc1-5496da11127e" />
 
 If the goal is not met, contributors can claim a refund:
 
-<img width="1600" height="850" alt="WhatsApp Image 2026-12-03 at 12 28 15" src="https://github.com/user-attachments/assets/2c267ed9-695c-4864-8250-cac0b6026044" />
+<img width="1600" height="850" alt="WhatsApp Image 2026-12-03 at 12 38 52" src="https://github.com/user-attachments/assets/f6ba4e06-d441-4366-859f-bed796b78b17" />
 
-<img width="1600" height="850" alt="WhatsApp Image 2026-12-03 at 12 26 53" src="https://github.com/user-attachments/assets/e7696a14-0ced-426c-95e7-c3043d76ac11" />
 
 # High-Level Overview:
 Teaches decentralized fundraising.
